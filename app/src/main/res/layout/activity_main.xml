@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#0F172A">
+
+    <LinearLayout
+        android:id="@+id/layoutLogin"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="visible">
+        <EditText android:id="@+id/edtEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="E-mail" android:textColorHint="#94A3B8"
+            android:textColor="#F1F5F9" android:inputType="textEmailAddress" />
+        <EditText android:id="@+id/edtSenha" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Senha (min 6 digitos)" android:textColorHint="#94A3B8" android:textColor="#F1F5F9" android:inputType="textPassword" />
+        <Button android:id="@+id/btnCadastrar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Cadastrar Usuario" android:backgroundTint="#22C55E" />
+        <Button android:id="@+id/btnLogin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Fazer Login" android:backgroundTint="#38BDF8" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutTarefas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <EditText android:id="@+id/edtNota" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="tarefa para a nuvem" android:textColorHint="#94A3B8"
+            android:textColor="#F1F5F9" />
+        <Button android:id="@+id/btnSalvarNota" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="adicionar tarefa" android:backgroundTint="#EAB308" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvTarefas"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</LinearLayout>
